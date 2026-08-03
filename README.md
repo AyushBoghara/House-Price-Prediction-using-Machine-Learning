@@ -2,8 +2,6 @@
 
 A Machine Learning project that predicts house prices based on various housing features. This project demonstrates the complete Machine Learning workflow, including data preprocessing, exploratory data analysis (EDA), feature engineering, model training, and performance evaluation using multiple regression algorithms.
 
----
-
 # 📖 Project Overview
 
 The goal of this project is to build and compare multiple regression models to predict house prices accurately.
@@ -22,8 +20,6 @@ The project follows an end-to-end Machine Learning pipeline:
 - Model Evaluation
 - Model Comparison
 
----
-
 # 🎯 Objective
 
 Predict the selling price of a house using various features such as:
@@ -37,7 +33,6 @@ Predict the selling price of a house using various features such as:
 - Furnishing Status
 - Other housing-related attributes
 
----
 
 # 📂 Project Structure
 
@@ -58,7 +53,6 @@ HousePricePrediction/
 ├── requirements.txt
 └── README.md
 ```
----
 
 
 # 📊 Dataset Information
@@ -78,7 +72,6 @@ The dataset contains various numerical and categorical features related to resid
 | furnishingstatus | Furnishing status |
 | price | Target Variable |
 
----
 
 # ⚙️ Technologies Used
 
@@ -92,8 +85,6 @@ The dataset contains various numerical and categorical features related to resid
 - Matplotlib
 - Seaborn
 - Scikit-learn
-
----
 
 # 🔍 Exploratory Data Analysis (EDA)
 
@@ -111,7 +102,6 @@ The notebook includes:
 - Distribution Plots
 - Heatmaps
 
----
 
 # 🛠 Feature Engineering
 
@@ -122,7 +112,6 @@ Feature engineering includes:
 - Data preprocessing
 - Feature selection
 
----
 
 # 🔄 Data Preprocessing
 
@@ -133,7 +122,7 @@ The following preprocessing techniques were applied:
 - Standardization using StandardScaler
 - Train-Test Split
 
----
+
 
 # 🤖 Machine Learning Models
 
@@ -142,7 +131,6 @@ The following regression models are trained and compared:
 - Linear Regression
 - Random Forest Regressor
 
----
 
 # 📈 Model Evaluation
 
@@ -154,7 +142,6 @@ Each model is evaluated using:
 
 These metrics are used to compare model performance and identify the best-performing model.
 
----
 
 # 🚀 Workflow
 
@@ -189,29 +176,22 @@ Prediction
 Model Evaluation
 ```
 
----
 
 # ▶️ How to Run
 
 ## 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/AyushBoghara/House-Price-Prediction-using-Machine-Learning.git
 ```
 
-## 2. Move into the project folder
-
-```bash
-cd 
-```
-
-## 3. Install dependencies
+## 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 4. Open Jupyter Notebook
+## 3. Open Jupyter Notebook
 
 ```bash
 jupyter notebook
@@ -225,13 +205,11 @@ train_model.ipynb
 
 Run all cells.
 
----
 
 # 📌 Results
 
 The project compares multiple regression algorithms and evaluates them using RMSE, MAE, and R² Score to determine the best-performing model for house price prediction.
 
----
 
 # 📚 Learning Outcomes
 
@@ -247,13 +225,10 @@ Through this project, you will learn:
 - Model Comparison
 - End-to-End Machine Learning Workflow
 
----
 
 # 📄 License
 
 This project is intended for educational and learning purposes.
-
----
 
 # 👨‍💻 Author
 
