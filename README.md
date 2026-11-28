@@ -224,16 +224,4 @@ Through this project, you will learn:
 - Model Evaluation
 - Model Comparison
 - End-to-End Machine Learning Workflow
-
-
-# 📄 License
-
-This project is intended for educational and learning purposes.
-
-# 👨‍💻 Author
-
-**Ayush Boghara**
-
-- Aspiring AI/ML Engineer
-- Python Developer
-- Data Science Enthusiast
+
